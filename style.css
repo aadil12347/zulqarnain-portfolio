@@ -1,24 +1,24 @@
 /* e:/0.1 Antigravity Repo/Hadi Cv website/style.css */
 :root,
 [data-theme="light"] {
-  --bg: #f7f5f0;
-  --bg-muted: #efece5;
-  --card: #faf8f4;
-  --card-elevated: #fdfcf9;
-  --fg: #1b2234;
-  --fg-soft: #3a4559;
-  --muted: #616b7d;
-  --border: #e2ddd3;
-  --border-strong: #cdc6b8;
-  --accent: #1d3557;
-  --accent-emerald: #0d9488;
-  --accent-blue: #0f766e;
-  --grid-line: rgba(27, 34, 52, 0.045);
-  --orb-fill: rgba(15, 118, 110, 0.065);
-  --stage-bg: radial-gradient(ellipse 80% 60% at 50% 40%, #faf8f3 0%, transparent 70%), linear-gradient(165deg, #f6f3ec, #eae5db);
-  --shadow-sm: 0 4px 16px rgba(27, 34, 52, 0.06);
-  --shadow-lg: 0 22px 50px rgba(27, 34, 52, 0.11);
-  --gradient-text: linear-gradient(135deg, #1b2234 0%, #1d3557 52%, #0f766e 100%);
+  --bg: #ece7dc;
+  --bg-muted: #e2dbcd;
+  --card: #f3efe6;
+  --card-elevated: #f7f4ec;
+  --fg: #16302b;
+  --fg-soft: #2e4a44;
+  --muted: #5b6e68;
+  --border: #d2c8b6;
+  --border-strong: #bcae96;
+  --accent: #0f766e;
+  --accent-emerald: #0f766e;
+  --accent-blue: #b45309;
+  --grid-line: rgba(22, 48, 43, 0.055);
+  --orb-fill: rgba(180, 83, 9, 0.08);
+  --stage-bg: radial-gradient(ellipse 80% 60% at 50% 40%, #f3efe6 0%, transparent 70%), linear-gradient(165deg, #ede7da, #ddd4c2);
+  --shadow-sm: 0 4px 16px rgba(22, 48, 43, 0.08);
+  --shadow-lg: 0 22px 50px rgba(22, 48, 43, 0.14);
+  --gradient-text: linear-gradient(135deg, #16302b 0%, #0f766e 55%, #b45309 100%);
 }
 
 [data-theme="dark"] {
