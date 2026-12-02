@@ -1,24 +1,24 @@
 /* e:/0.1 Antigravity Repo/Hadi Cv website/style.css */
 :root,
 [data-theme="light"] {
-  --bg: #ffffff;
-  --bg-muted: #f5f6f8;
-  --card: #f9fafb;
-  --card-elevated: #ffffff;
-  --fg: #0b0f19;
-  --fg-soft: #334155;
-  --muted: #64748b;
-  --border: #e2e8f0;
-  --border-strong: #cbd5e1;
-  --accent: #0f172a;
-  --accent-emerald: #10b981;
-  --accent-blue: #2563eb;
-  --grid-line: rgba(15, 23, 42, 0.04);
-  --orb-fill: rgba(15, 23, 42, 0.045);
-  --stage-bg: radial-gradient(ellipse 80% 60% at 50% 40%, #f8fafc 0%, transparent 70%), linear-gradient(165deg, #f8fafc, #eef2f6);
-  --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.05);
-  --shadow-lg: 0 22px 50px rgba(15, 23, 42, 0.11);
-  --gradient-text: linear-gradient(135deg, #0b0f19 0%, #334155 55%, #0284c7 100%);
+  --bg: #f7f5f0;
+  --bg-muted: #efece5;
+  --card: #faf8f4;
+  --card-elevated: #fdfcf9;
+  --fg: #1b2234;
+  --fg-soft: #3a4559;
+  --muted: #616b7d;
+  --border: #e2ddd3;
+  --border-strong: #cdc6b8;
+  --accent: #1d3557;
+  --accent-emerald: #0d9488;
+  --accent-blue: #0f766e;
+  --grid-line: rgba(27, 34, 52, 0.045);
+  --orb-fill: rgba(15, 118, 110, 0.065);
+  --stage-bg: radial-gradient(ellipse 80% 60% at 50% 40%, #faf8f3 0%, transparent 70%), linear-gradient(165deg, #f6f3ec, #eae5db);
+  --shadow-sm: 0 4px 16px rgba(27, 34, 52, 0.06);
+  --shadow-lg: 0 22px 50px rgba(27, 34, 52, 0.11);
+  --gradient-text: linear-gradient(135deg, #1b2234 0%, #1d3557 52%, #0f766e 100%);
 }
 
 [data-theme="dark"] {
@@ -56,7 +56,7 @@ html {
 }
 
 body {
-  font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   background-color: var(--bg);
   color: var(--fg);
   line-height: 1.6;
@@ -64,8 +64,12 @@ body {
   transition: background-color 0.28s ease, color 0.28s ease;
 }
 
+h1, h2, h3, h4, .stat-cell__val {
+  font-family: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
 .mono {
-  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
 a {
@@ -120,7 +124,7 @@ input {
 }
 
 .nav-logo {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "IBM Plex Mono", monospace;
   font-weight: 700;
   font-size: 1.18rem;
   letter-spacing: -0.03em;
@@ -849,7 +853,7 @@ a.hero-link-item:hover {
 .mockup-badge-row {
   display: flex;
   justify-content: space-between;
-  font-family: "JetBrains Mono", monospace;
+  font-family: "IBM Plex Mono", monospace;
   font-size: 0.6rem;
   font-weight: 700;
   color: var(--accent-emerald);
@@ -1012,13 +1016,13 @@ a.hero-link-item:hover {
 }
 
 .deck-card__num {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "IBM Plex Mono", monospace;
   font-size: 0.72rem;
   color: var(--muted);
 }
 
 .deck-card__tag {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "IBM Plex Mono", monospace;
   font-size: 0.65rem;
   padding: 0.22rem 0.55rem;
   border-radius: 999px;
